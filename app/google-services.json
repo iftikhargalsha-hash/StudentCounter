@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "533879337049",
+    "project_id": "studentcounter-ec72e",
+    "storage_bucket": "studentcounter-ec72e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:533879337049:android:4c7662fe8c7d336c3e8148",
+        "android_client_info": {
+          "package_name": "com.example.studentcounter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvH62HjuCcuFMuD3e1e5sWeBkdBI0oFZg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
